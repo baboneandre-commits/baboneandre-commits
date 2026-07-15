@@ -1,16 +1,27 @@
-## Hi there 👋
+Olá! 👋
 
-<!--
-**baboneandre-commits/baboneandre-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é André Babone.
 
-Here are some ideas to get you started:
+🎓 Biomedical Informatics Student @ UFPR
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Atualmente estudando
+
+• C++
+• JavaScript
+• Linux
+• Git
+• Bash
+
+📚 Interesses
+
+• Software Development
+
+• Algorithms
+
+• Health Technology
+
+📫 Contato
+
+LinkedIn: www.linkedin.com/in/andrebabone
+
+Email: baboneandre@gmail.com
